@@ -1,0 +1,93 @@
+.comtainer{
+    background-color: beige;
+}
+
+
+.nav{
+    width: 1500px;
+    height: 80px;
+     border: 1px solid black;
+    background-color: black;
+  font-size: 30px;
+  padding-top: 30px;
+   border-radius: 20px;
+   
+    
+}
+
+.nav >a{  
+   
+  
+     /* padding-top: 10px; */
+    /* border: 2px solid black; */
+    color: white;
+    /* border-radius: 10PX;  */
+    /* margin: 5px; */
+      text-decoration: none;
+      size: 5px;
+      /* margin-left:170px ; */
+      padding-left: 150px; 
+}
+.nav >a :hover{
+    color: rgb(196, 96, 15);
+    font-style: uderlin;
+}
+
+.pic{
+   
+    width: 65px;
+    height: 75px;
+    margin-right: 90px;
+    margin-left: 10px;
+align:left;
+border-radius: 20px;
+padding-top: -15px;
+
+}
+.nav >button{
+    margin:10px ;
+
+}
+.button{
+    border: 2px solid black;
+    border-radius:10px ;
+    background-color: red;
+    text-decoration: white;
+    color: white;
+    height: 35px;
+    font-size: 20px;
+}
+.button:hover{
+    background:white;
+    color:black ;
+}
+.button1{
+    border: 2px solid white;
+    border-radius:10px ;
+    background-color: black;
+    text-decoration: white;
+    color: white;
+    height: 35px;
+    font-size: 20px;
+    margin-left:250px ;
+
+}
+.button1:hover{
+    background:white;
+    color: black;
+}
+
+.video1{
+    margin-left: 130px;
+
+
+}
+.adding{
+    text-align: center;
+}
+ hr{
+    size: 8px;
+    color:orange ;
+    align-items: center;
+    width: 1350px;
+}
